@@ -4336,3 +4336,4 @@ timestamp_utc,search_term,totalResultsLocal,totalResultsPC,total,first,last,COMB
 2026-12-06T08:20:02.077986+00:00,cats AND dogs,,,,,,,,,,,,,,,,,,,,,90.0,200,Expecting value: line 1 column 1 (char 0),False,,False
 2026-12-06T08:31:55.503434+00:00,saltwater encroachment AND climate change,,,,,,,,,,,,,,,,,,,,,344.7,200,Expecting value: line 1 column 1 (char 0),False,,False
 2026-12-06T08:46:44.729529+00:00,project management AND software,,,,,,,,,,,,,,,,,,,,,316.9,200,Expecting value: line 1 column 1 (char 0),False,,False
+2026-12-06T09:03:12.556448+00:00,history of japanese art,,,,,,,,,,,,,,,,,,,,,256.4,200,Expecting value: line 1 column 1 (char 0),False,,False
