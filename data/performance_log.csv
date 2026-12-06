@@ -4338,3 +4338,4 @@ timestamp_utc,search_term,totalResultsLocal,totalResultsPC,total,first,last,COMB
 2026-12-06T08:46:44.729529+00:00,project management AND software,,,,,,,,,,,,,,,,,,,,,316.9,200,Expecting value: line 1 column 1 (char 0),False,,False
 2026-12-06T09:03:12.556448+00:00,history of japanese art,,,,,,,,,,,,,,,,,,,,,256.4,200,Expecting value: line 1 column 1 (char 0),False,,False
 2026-12-06T09:17:08.529474+00:00,science,758910,58734395,78003671,1,5,5830,5776,88,1013,4663,959,65,674,1272,1228,44,1,5803,0,1,6209.8,200,,False,0.0,False
+2026-12-06T09:32:06.635321+00:00,maryland history,20769,63371,231484,1,5,882,433,56,233,136,68,2,18,659,618,41,0,851,0,0,1031.7,200,,False,0.0,False
