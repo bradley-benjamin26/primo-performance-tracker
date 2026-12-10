@@ -4706,3 +4706,4 @@ timestamp_utc,search_term,totalResultsLocal,totalResultsPC,total,first,last,COMB
 2026-12-10T07:27:43.177542+00:00,project management AND software,6015,90953,195078,1,5,1068,712,45,286,379,280,2,33,917,881,36,0,1056,0,3,1459.4,200,,False,0.0,False
 2026-12-10T07:40:34.528261+00:00,history of japanese art,,,,,,,,,,,,,,,,,,,,,30105.4,,"HTTPSConnectionPool(host='usmai-umcp.primo.exlibrisgroup.com', port=443): Read timed out. (read timeout=30)",False,,False
 2026-12-10T07:48:19.268190+00:00,science,759809,58710069,77849951,1,5,6483,6416,3005,1191,2213,1433,3,641,1703,1643,60,0,6443,0,1,6611.7,200,,False,0.0,False
+2026-12-10T08:04:35.963115+00:00,maryland history,20777,63369,231566,1,5,591,339,36,235,65,22,3,9,582,540,42,0,582,0,0,889.7,200,,False,0.0,False
