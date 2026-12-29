@@ -6476,3 +6476,4 @@ timestamp_utc,search_term,totalResultsLocal,totalResultsPC,total,first,last,COMB
 2026-12-29T03:58:51.330896+00:00,science,760676,58846788,59607464,1,5,1194,1135,92,608,428,136,2,19,1181,1129,52,0,1182,0,1,1454.2,200,,False,23.6,False
 2026-12-29T04:22:12.753000+00:00,maryland history,20796,63692,232716,1,5,1104,1061,50,909,98,35,1,15,637,597,40,0,1091,0,0,1392.2,200,,False,0.0,False
 2026-12-29T04:42:00.381785+00:00,linear algebra,5932,119864,255790,1,5,923,329,85,92,144,105,1,14,337,290,47,0,914,0,0,1289.8,200,,False,0.0,False
+2026-12-29T04:54:43.927635+00:00,Migration and Labor 1900,,,,,,,,,,,,,,,,,,,,,6084.9,,"('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",False,,False
